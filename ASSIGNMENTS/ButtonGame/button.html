@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Guess the Number Game</title>
+    <link rel="stylesheet" href="button.css">
+</head>
+<body>
+    <h1>Guess the Hidden Number</h1>
+    <p id="targetNumber"></p>
+
+    <div id="buttonsContainer">
+       
+        <button class="circle" onclick="makeGuess(0)"></button>
+        <button class="circle" onclick="makeGuess(1)"></button>
+        <button class="circle" onclick="makeGuess(2)"></button>
+        <button class="circle" onclick="makeGuess(3)"></button>
+        <button class="circle" onclick="makeGuess(4)"></button>
+        <button class="circle" onclick="makeGuess(5)"></button>
+        <button class="circle" onclick="makeGuess(6)"></button>
+        <button class="circle" onclick="makeGuess(7)"></button>
+        <button class="circle" onclick="makeGuess(8)"></button>
+        <button class="circle" onclick="makeGuess(9)"></button>
+    </div>
+
+    <p id="message"></p>
+    <button onclick="resetGame()">Reset Game</button>
+
+    <script src="button.js"></script>
+</body>
+</html>

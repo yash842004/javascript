@@ -1,0 +1,45 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 30px;
+}
+
+#targetNumber {
+    font-size: 22px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+#buttonsContainer {
+    display: grid;
+    grid-template-columns: repeat(5, 60px);
+    grid-gap: 15px;
+    justify-content: center;
+    margin: 20px;
+}
+
+.circle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 2px solid #333;
+    background-color: blue;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-size: 18px;
+}
+
+.circle.correct {
+    background-color: green;
+    color: white;
+}
+
+.circle.wrong {
+    background-color: red;
+    color: white;
+}
+
+#message {
+    font-size: 18px;
+    margin-top: 20px;
+}

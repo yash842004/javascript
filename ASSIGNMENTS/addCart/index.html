@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="date-container"></div>
+
+  <p><label>Select Product:</label></p>
+  <select id="product">
+    <option value="nan" data-price="0"> not item</option>
+    <option value="Biscuit" data-price="10">Biscuit - 10</option>
+    <option value="Waffer" data-price="5">Waffer - 5</option>
+    <option value="Chocolate" data-price="20">Chocolate - 20</option>
+  </select>
+
+  <p><label>Quantity:</label></p>
+  <select id="quantity">
+    <option>1</option>
+    <option>2</option>
+    <option>3</option>
+    <option>4</option>
+    <option>5</option>
+    <option>6</option>
+    <option>7</option>
+    <option>8</option>
+    <option>9</option>
+    <option>10</option>
+  </select>
+
+  <br><br>
+
+  <button onclick="addToCart()">Add to Cart</button>
+
+  <br><br>
+
+  <table border="1">
+    <thead>
+      <tr>
+        <th>Product Name</th>
+        <th>Price (Rs )</th>
+        <th>Quantity</th>
+        <th>Total (Rs )</th>
+      </tr>
+    </thead>
+    <tbody id="cart-body">
+    </tbody>
+    <tfoot>
+      <tr>
+        <td colspan="3" style="text-align: right;">Total Bill:</td>
+        <td id="total-bill">Rs. 0</td>
+      </tr>
+    </tfoot>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
