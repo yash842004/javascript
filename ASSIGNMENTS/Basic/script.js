@@ -595,20 +595,51 @@
 //     outputTxt.setAttribute('style','color:orange')
 // })
 
+// const userBtn = document.querySelector(".userBtn");
 
-const userBtn = document.querySelector(".userBtn");
+// userBtn.addEventListener('click', (event) => {
+//     fetchUser(event);
+// });
 
-userBtn.addEventListener('click', (event) => {
-    fetchUser(event);
-});
+// let users;
+// const fetchUser = async (event) => {
+//     try {
+//         const response = await fetch('https://dummyjson.com/users');
+//         if (response.ok) {
+//             const data = await response.json();
+//             users = data.users;
+//             console.log(data.users[0]);
+//         } else {
+//             console.log("Error: Response was not ok");
+//         }
+//     } catch (error) {
+//         console.log("Error fetching users:", error);
+//     }
+// };
 
-const fetchUser = (event) => {
-    fetch('https://dummyjson.com/users')
-        .then(response => response.json())
-        .then(data => {
-            console.log(data); 
-        })
-        .catch(error => {
-            console.log("Error fetching users:", error);
-        });
-};
+
+async function fetchTodos() {
+  try {
+    const response = await fetch('https://dummyjson.com/todos');
+    const data = await response.json();
+    const todos = data.todos;
+
+    const tableBody = document.querySelector('#todoTable tbody');
+    
+
+    todos.forEach(todo => {
+      const row = document.createElement('tr');
+
+      row.innerHTML = `
+        <td>${todo.id}</td>
+        <td>${todo.todo}</td>
+        <td>${todo.completed ? "Yes" : "No"}</td>
+        <td>${todo.userId}</td>
+      `;
+
+      tableBody.appendChild(row);
+    });
+  } catch (error) {
+    console.error("Error fetching todos:", error);
+  }
+}
